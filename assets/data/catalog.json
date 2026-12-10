@@ -1,0 +1,870 @@
+{
+ "categories": [
+  {
+   "id": "women",
+   "name": "Women",
+   "count": 1240,
+   "parentId": null,
+   "image": "corset-noir-dress.jpg"
+  },
+  {
+   "id": "men",
+   "name": "Men",
+   "count": 860,
+   "parentId": null,
+   "image": "check-oxford-shirt.jpg"
+  },
+  {
+   "id": "audio",
+   "name": "Audio",
+   "count": 340,
+   "parentId": null,
+   "image": "studio-buds-pro.jpg"
+  },
+  {
+   "id": "watches",
+   "name": "Watches",
+   "count": 410,
+   "parentId": null,
+   "image": "chrono-field-watch.jpg"
+  },
+  {
+   "id": "shoes",
+   "name": "Shoes",
+   "count": 1120,
+   "parentId": null,
+   "image": "court-low-01.jpg"
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "count": 640,
+   "parentId": null,
+   "image": "opal-desk-lamp.jpg"
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "count": 520,
+   "parentId": null,
+   "image": "macbook-air-13.jpg"
+  },
+  {
+   "id": "bags",
+   "name": "Bags",
+   "count": 480,
+   "parentId": null,
+   "image": "studio-tote.jpg"
+  },
+  {
+   "id": "outerwear",
+   "name": "Outerwear",
+   "count": 34,
+   "parentId": "men",
+   "image": "check-oxford-shirt.jpg"
+  },
+  {
+   "id": "dresses",
+   "name": "Dresses",
+   "count": 48,
+   "parentId": "women",
+   "image": "corset-noir-dress.jpg"
+  },
+  {
+   "id": "knitwear",
+   "name": "Knitwear",
+   "count": 24,
+   "parentId": "women",
+   "image": "blue-frock.jpg"
+  },
+  {
+   "id": "tailored",
+   "name": "Tailored",
+   "count": 19,
+   "parentId": "men",
+   "image": "check-oxford-shirt.jpg"
+  },
+  {
+   "id": "sneakers",
+   "name": "Sneakers",
+   "count": 32,
+   "parentId": "shoes",
+   "image": "samba-og.jpg"
+  },
+  {
+   "id": "tote",
+   "name": "Tote Bags",
+   "count": 24,
+   "parentId": "bags",
+   "image": "studio-tote.jpg"
+  },
+  {
+   "id": "sunglasses",
+   "name": "Sunglasses",
+   "count": 18,
+   "parentId": "women",
+   "image": "sun-classic.jpg"
+  },
+  {
+   "id": "scarves",
+   "name": "Scarves",
+   "count": 12,
+   "parentId": "women",
+   "image": "weekender-pack.jpg"
+  },
+  {
+   "id": "beauty",
+   "name": "Beauty",
+   "count": 96,
+   "parentId": "women",
+   "image": "velvet-lip-set.jpg"
+  },
+  {
+   "id": "jewellery",
+   "name": "Jewellery",
+   "count": 41,
+   "parentId": "women",
+   "image": "crystal-earring.jpg"
+  }
+ ],
+ "brands": [
+  {
+   "id": "apple",
+   "name": "Apple",
+   "tagline": "Electronics"
+  },
+  {
+   "id": "nike",
+   "name": "Nike",
+   "tagline": "Footwear"
+  },
+  {
+   "id": "sony",
+   "name": "Sony",
+   "tagline": "Audio"
+  },
+  {
+   "id": "zara",
+   "name": "Zara",
+   "tagline": "Fashion"
+  },
+  {
+   "id": "samsung",
+   "name": "Samsung",
+   "tagline": "Devices"
+  },
+  {
+   "id": "dyson",
+   "name": "Dyson",
+   "tagline": "Home Tech"
+  }
+ ],
+ "products": [
+  {
+   "id": "court-low-01",
+   "name": "Court Low 01",
+   "brand": "Nike",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 2800,
+   "oldPrice": 3500,
+   "rating": 4.8,
+   "reviews": 124,
+   "colour": "Terracotta/White",
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "court-low-01.jpg",
+    "court-low-01-detail.jpg",
+    "court-low-01-macro.jpg"
+   ],
+   "description": "Full-grain tumbled leather upper paired with a cushioned cupsole for all-day wear. Finished with tonal stitching and breathable textile lining.",
+   "tags": [
+    "featured",
+    "offer"
+   ]
+  },
+  {
+   "id": "vomero-5-roam",
+   "name": "Vomero 5 Roam",
+   "brand": "Nike",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 3560,
+   "oldPrice": 4150,
+   "rating": 4.7,
+   "reviews": 89,
+   "colour": "Crimson/Black",
+   "sizes": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "vomero-5-roam.jpg",
+    "vomero-5-roam-detail.jpg",
+    "vomero-5-roam-macro.jpg"
+   ],
+   "description": "A running silhouette rebuilt for the street with layered mesh, suede overlays and a foam midsole that keeps its shape mile after mile.",
+   "tags": [
+    "offer"
+   ]
+  },
+  {
+   "id": "samba-og",
+   "name": "Samba OG",
+   "brand": "Adidas",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 4290,
+   "oldPrice": 4600,
+   "rating": 4.9,
+   "reviews": 210,
+   "colour": "Cream/Red",
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43"
+   ],
+   "images": [
+    "samba-og.jpg",
+    "samba-og-detail.jpg",
+    "samba-og-macro.jpg"
+   ],
+   "description": "A terrace classic in soft leather with a gum outsole and suede toe cap. Ages into a patina you cannot buy new.",
+   "tags": [
+    "featured"
+   ]
+  },
+  {
+   "id": "saddle-studio",
+   "name": "Saddle Studio",
+   "brand": "Adidas",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 4550,
+   "oldPrice": null,
+   "rating": 4.8,
+   "reviews": 64,
+   "colour": "Nude/Black",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "images": [
+    "saddle-studio.jpg",
+    "saddle-studio-detail.jpg",
+    "saddle-studio-macro.jpg"
+   ],
+   "description": "Sculpted heel with a padded collar and a leather-lined footbed. Made for long days that end somewhere nice.",
+   "tags": []
+  },
+  {
+   "id": "golden-hour-loafer",
+   "name": "Golden Hour Loafer",
+   "brand": "Zara",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 2150,
+   "oldPrice": null,
+   "rating": 4.5,
+   "reviews": 38,
+   "colour": "Gold",
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "golden-hour-loafer.jpg",
+    "golden-hour-loafer-detail.jpg",
+    "golden-hour-loafer-macro.jpg"
+   ],
+   "description": "A low block heel in a metallic finish, cut close to the foot with a square toe and a soft leather insole.",
+   "tags": []
+  },
+  {
+   "id": "studio-tote",
+   "name": "Studio Tote",
+   "brand": "Zara",
+   "categoryId": "bags",
+   "subCategoryId": "tote",
+   "price": 2950,
+   "oldPrice": 3400,
+   "rating": 4.9,
+   "reviews": 187,
+   "colour": "Tan Leather",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "studio-tote.jpg",
+    "studio-tote-detail.jpg",
+    "studio-tote-macro.jpg"
+   ],
+   "description": "Structured tote in full-grain leather with a suede-lined interior, a laptop sleeve and two rolled top handles.",
+   "tags": [
+    "featured",
+    "bestSeller"
+   ]
+  },
+  {
+   "id": "saddle-bag",
+   "name": "Saddle Bag",
+   "brand": "Zara",
+   "categoryId": "bags",
+   "subCategoryId": "tote",
+   "price": 3200,
+   "oldPrice": null,
+   "rating": 4.7,
+   "reviews": 92,
+   "colour": "Black Leather",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "saddle-bag.jpg",
+    "saddle-bag-detail.jpg",
+    "saddle-bag-macro.jpg"
+   ],
+   "description": "A compact crossbody with an adjustable strap and a magnetic flap closure. Holds a phone, a cardholder and keys.",
+   "tags": [
+    "topRated"
+   ]
+  },
+  {
+   "id": "weekender-pack",
+   "name": "Weekender Pack",
+   "brand": "Orega",
+   "categoryId": "bags",
+   "subCategoryId": "tote",
+   "price": 1850,
+   "oldPrice": null,
+   "rating": 4.6,
+   "reviews": 41,
+   "colour": "Ivory",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "weekender-pack.jpg",
+    "weekender-pack-detail.jpg",
+    "weekender-pack-macro.jpg"
+   ],
+   "description": "Water-resistant canvas backpack with a padded laptop compartment, a drawstring top and a webbing grab handle.",
+   "tags": []
+  },
+  {
+   "id": "chrono-field-watch",
+   "name": "Chrono Field Watch",
+   "brand": "Orega",
+   "categoryId": "watches",
+   "subCategoryId": "watches",
+   "price": 4850,
+   "oldPrice": null,
+   "rating": 4.9,
+   "reviews": 156,
+   "colour": "Brown Leather",
+   "sizes": [
+    "42mm"
+   ],
+   "images": [
+    "chrono-field-watch.jpg",
+    "chrono-field-watch-detail.jpg",
+    "chrono-field-watch-macro.jpg"
+   ],
+   "description": "A 42mm brushed steel case with a domed sapphire crystal, a 60-hour movement and a hand-stitched leather strap.",
+   "tags": [
+    "bestSeller",
+    "topRated"
+   ]
+  },
+  {
+   "id": "celini-automatic",
+   "name": "Celini Automatic",
+   "brand": "Orega",
+   "categoryId": "watches",
+   "subCategoryId": "watches",
+   "price": 9800,
+   "oldPrice": null,
+   "rating": 5.0,
+   "reviews": 27,
+   "colour": "Steel",
+   "sizes": [
+    "40mm"
+   ],
+   "images": [
+    "celini-automatic.jpg",
+    "celini-automatic-detail.jpg",
+    "celini-automatic-macro.jpg"
+   ],
+   "description": "Automatic calibre in a slim steel case with an exhibition back and an alligator strap. A quiet, permanent kind of object.",
+   "tags": [
+    "topRated"
+   ]
+  },
+  {
+   "id": "datejust-gold",
+   "name": "Datejust Gold",
+   "brand": "Orega",
+   "categoryId": "watches",
+   "subCategoryId": "watches",
+   "price": 12500,
+   "oldPrice": null,
+   "rating": 4.9,
+   "reviews": 12,
+   "colour": "Gold",
+   "sizes": [
+    "34mm"
+   ],
+   "images": [
+    "datejust-gold.jpg",
+    "datejust-gold-detail.jpg",
+    "datejust-gold-macro.jpg"
+   ],
+   "description": "Yellow-gold plated case with a fluted bezel, a champagne dial and a jubilee bracelet that tapers to the clasp.",
+   "tags": []
+  },
+  {
+   "id": "studio-buds-pro",
+   "name": "Studio-Buds Pro",
+   "brand": "Sony",
+   "categoryId": "audio",
+   "subCategoryId": "audio",
+   "price": 4100,
+   "oldPrice": 4800,
+   "rating": 4.9,
+   "reviews": 341,
+   "colour": "Silver",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "studio-buds-pro.jpg",
+    "studio-buds-pro-detail.jpg",
+    "studio-buds-pro-macro.jpg"
+   ],
+   "description": "Active noise cancelling over-ear headphones with 40-hour playback, spatial audio and a memory-foam headband.",
+   "tags": [
+    "featured",
+    "offer",
+    "bestSeller"
+   ]
+  },
+  {
+   "id": "studio-anc-max",
+   "name": "Studio ANC Max",
+   "brand": "Sony",
+   "categoryId": "audio",
+   "subCategoryId": "audio",
+   "price": 5200,
+   "oldPrice": null,
+   "rating": 4.8,
+   "reviews": 268,
+   "colour": "White",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "studio-anc-max.jpg",
+    "studio-anc-max-detail.jpg",
+    "studio-anc-max-macro.jpg"
+   ],
+   "description": "Adaptive noise cancelling earbuds with a transparency mode, wireless charging case and IPX4 sweat resistance.",
+   "tags": [
+    "bestSeller"
+   ]
+  },
+  {
+   "id": "echo-home",
+   "name": "Echo Home",
+   "brand": "Sony",
+   "categoryId": "audio",
+   "subCategoryId": "audio",
+   "price": 2400,
+   "oldPrice": null,
+   "rating": 4.5,
+   "reviews": 73,
+   "colour": "Charcoal",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "echo-home.jpg",
+    "echo-home-detail.jpg",
+    "echo-home-macro.jpg"
+   ],
+   "description": "A room-filling smart speaker with a 3-inch woofer, far-field microphones and multi-room audio support.",
+   "tags": []
+  },
+  {
+   "id": "sun-classic",
+   "name": "Sun Classic",
+   "brand": "Orega",
+   "categoryId": "sunglasses",
+   "subCategoryId": "sunglasses",
+   "price": 1450,
+   "oldPrice": null,
+   "rating": 4.4,
+   "reviews": 58,
+   "colour": "Tortoise",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "sun-classic.jpg",
+    "sun-classic-detail.jpg",
+    "sun-classic-macro.jpg"
+   ],
+   "description": "Acetate frames with polarised UV400 lenses and a keyhole bridge. Comes with a hard case and a cloth.",
+   "tags": []
+  },
+  {
+   "id": "nightshade-shades",
+   "name": "Nightshade Shades",
+   "brand": "Orega",
+   "categoryId": "sunglasses",
+   "subCategoryId": "sunglasses",
+   "price": 1690,
+   "oldPrice": null,
+   "rating": 4.6,
+   "reviews": 44,
+   "colour": "Black",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "nightshade-shades.jpg",
+    "nightshade-shades-detail.jpg",
+    "nightshade-shades-macro.jpg"
+   ],
+   "description": "A squared silhouette in matte acetate with smoked lenses and spring hinges that keep the fit firm.",
+   "tags": []
+  },
+  {
+   "id": "opal-desk-lamp",
+   "name": "Opal Desk Lamp",
+   "brand": "Dyson",
+   "categoryId": "home",
+   "subCategoryId": "home",
+   "price": 2150,
+   "oldPrice": null,
+   "rating": 4.8,
+   "reviews": 96,
+   "colour": "Opal/Steel",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "opal-desk-lamp.jpg",
+    "opal-desk-lamp-detail.jpg",
+    "opal-desk-lamp-macro.jpg"
+   ],
+   "description": "A hand-blown opal glass shade on a brushed steel stem, with a warm dimmable LED and an inline touch switch.",
+   "tags": [
+    "featured",
+    "topRated"
+   ]
+  },
+  {
+   "id": "ceramic-planter",
+   "name": "Ceramic Planter",
+   "brand": "Dyson",
+   "categoryId": "home",
+   "subCategoryId": "home",
+   "price": 890,
+   "oldPrice": null,
+   "rating": 4.3,
+   "reviews": 31,
+   "colour": "Sand",
+   "sizes": [
+    "Medium"
+   ],
+   "images": [
+    "ceramic-planter.jpg",
+    "ceramic-planter-detail.jpg",
+    "ceramic-planter-macro.jpg"
+   ],
+   "description": "Stoneware planter with a matte glaze and a drainage tray. Thrown in small batches, so no two are identical.",
+   "tags": []
+  },
+  {
+   "id": "velvet-lip-set",
+   "name": "Velvet Lip Set",
+   "brand": "Zara",
+   "categoryId": "beauty",
+   "subCategoryId": "beauty",
+   "price": 1250,
+   "oldPrice": null,
+   "rating": 4.6,
+   "reviews": 84,
+   "colour": "Ruby",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "velvet-lip-set.jpg",
+    "velvet-lip-set-detail.jpg",
+    "velvet-lip-set-macro.jpg"
+   ],
+   "description": "Three matte lip colours in a weighted metal case. Pigment-heavy, non-drying, and comfortable for a full day.",
+   "tags": []
+  },
+  {
+   "id": "lash-noir-mascara",
+   "name": "Lash Noir Mascara",
+   "brand": "Zara",
+   "categoryId": "beauty",
+   "subCategoryId": "beauty",
+   "price": 780,
+   "oldPrice": null,
+   "rating": 4.4,
+   "reviews": 120,
+   "colour": "Black",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "lash-noir-mascara.jpg",
+    "lash-noir-mascara-detail.jpg",
+    "lash-noir-mascara-macro.jpg"
+   ],
+   "description": "A lengthening mascara with a tapered brush and a buildable formula that stays put without flaking.",
+   "tags": []
+  },
+  {
+   "id": "ck-one-essence",
+   "name": "CK One Essence",
+   "brand": "Zara",
+   "categoryId": "beauty",
+   "subCategoryId": "beauty",
+   "price": 3400,
+   "oldPrice": null,
+   "rating": 4.7,
+   "reviews": 65,
+   "colour": "100ml",
+   "sizes": [
+    "100ml"
+   ],
+   "images": [
+    "ck-one-essence.jpg",
+    "ck-one-essence-detail.jpg",
+    "ck-one-essence-macro.jpg"
+   ],
+   "description": "A clean citrus opening over green tea and amber. Light enough for the day, warm enough for the evening.",
+   "tags": []
+  },
+  {
+   "id": "macbook-air-13",
+   "name": "MacBook Air 13",
+   "brand": "Apple",
+   "categoryId": "tech",
+   "subCategoryId": "tech",
+   "price": 48900,
+   "oldPrice": null,
+   "rating": 4.9,
+   "reviews": 210,
+   "colour": "Space Grey",
+   "sizes": [
+    "256GB",
+    "512GB"
+   ],
+   "images": [
+    "macbook-air-13.jpg",
+    "macbook-air-13-detail.jpg",
+    "macbook-air-13-macro.jpg"
+   ],
+   "description": "A fanless aluminium laptop with a 13-inch retina display, all-day battery and a keyboard that finally works.",
+   "tags": [
+    "featured",
+    "topRated"
+   ]
+  },
+  {
+   "id": "iphone-13-pro",
+   "name": "iPhone 13 Pro",
+   "brand": "Apple",
+   "categoryId": "tech",
+   "subCategoryId": "tech",
+   "price": 32000,
+   "oldPrice": null,
+   "rating": 4.8,
+   "reviews": 402,
+   "colour": "Sierra Blue",
+   "sizes": [
+    "128GB",
+    "256GB"
+   ],
+   "images": [
+    "iphone-13-pro.jpg",
+    "iphone-13-pro-detail.jpg",
+    "iphone-13-pro-macro.jpg"
+   ],
+   "description": "Pro camera system with a 120Hz display, ceramic shield front and a battery that comfortably clears a day.",
+   "tags": [
+    "bestSeller"
+   ]
+  },
+  {
+   "id": "airpower-pad",
+   "name": "AirPower Pad",
+   "brand": "Apple",
+   "categoryId": "tech",
+   "subCategoryId": "tech",
+   "price": 1900,
+   "oldPrice": null,
+   "rating": 4.2,
+   "reviews": 87,
+   "colour": "White",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "airpower-pad.jpg",
+    "airpower-pad-detail.jpg",
+    "airpower-pad-macro.jpg"
+   ],
+   "description": "A flat wireless charging pad for phone, watch and buds, with a woven surface that keeps devices from sliding.",
+   "tags": []
+  },
+  {
+   "id": "crystal-earring",
+   "name": "Crystal Earring",
+   "brand": "Zara",
+   "categoryId": "women",
+   "subCategoryId": "jewellery",
+   "price": 1150,
+   "oldPrice": null,
+   "rating": 4.5,
+   "reviews": 29,
+   "colour": "Emerald",
+   "sizes": [
+    "One size"
+   ],
+   "images": [
+    "crystal-earring.jpg",
+    "crystal-earring-detail.jpg",
+    "crystal-earring-macro.jpg"
+   ],
+   "description": "A single crystal drop on a gold-plated hoop. Light enough to forget you are wearing it.",
+   "tags": []
+  },
+  {
+   "id": "corset-noir-dress",
+   "name": "Corset Noir Dress",
+   "brand": "Zara",
+   "categoryId": "women",
+   "subCategoryId": "dresses",
+   "price": 2700,
+   "oldPrice": null,
+   "rating": 4.7,
+   "reviews": 51,
+   "colour": "Black",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "images": [
+    "corset-noir-dress.jpg",
+    "corset-noir-dress-detail.jpg",
+    "corset-noir-dress-macro.jpg"
+   ],
+   "description": "A boned corset bodice on a fluid skirt, finished with a hidden side zip and a fully lined interior.",
+   "tags": [
+    "topRated"
+   ]
+  },
+  {
+   "id": "blue-frock",
+   "name": "Blue Frock",
+   "brand": "Zara",
+   "categoryId": "women",
+   "subCategoryId": "dresses",
+   "price": 1980,
+   "oldPrice": null,
+   "rating": 4.4,
+   "reviews": 36,
+   "colour": "Sky Blue",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "images": [
+    "blue-frock.jpg",
+    "blue-frock-detail.jpg",
+    "blue-frock-macro.jpg"
+   ],
+   "description": "A lightweight cotton frock with a gathered waist and mother-of-pearl buttons down the front.",
+   "tags": []
+  },
+  {
+   "id": "check-oxford-shirt",
+   "name": "Check Oxford Shirt",
+   "brand": "Zara",
+   "categoryId": "men",
+   "subCategoryId": "outerwear",
+   "price": 1350,
+   "oldPrice": null,
+   "rating": 4.3,
+   "reviews": 47,
+   "colour": "Navy Check",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "check-oxford-shirt.jpg",
+    "check-oxford-shirt-detail.jpg",
+    "check-oxford-shirt-macro.jpg"
+   ],
+   "description": "Brushed cotton oxford in a tonal check, with a button-down collar and a single chest pocket.",
+   "tags": []
+  },
+  {
+   "id": "cloud-runner",
+   "name": "Cloud Runner",
+   "brand": "Nike",
+   "categoryId": "shoes",
+   "subCategoryId": "sneakers",
+   "price": 3450,
+   "oldPrice": null,
+   "rating": 4.6,
+   "reviews": 78,
+   "colour": "Sand",
+   "sizes": [
+    "38",
+    "39",
+    "40",
+    "41",
+    "42"
+   ],
+   "images": [
+    "cloud-runner.jpg",
+    "cloud-runner-detail.jpg",
+    "cloud-runner-macro.jpg"
+   ],
+   "description": "A knit runner with a rocker sole and a padded heel counter. Light enough for travel, stable enough for the gym.",
+   "tags": []
+  }
+ ]
+}
