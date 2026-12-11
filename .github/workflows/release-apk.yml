@@ -1,0 +1,57 @@
+name: Release APK
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Install packages
+        run: flutter pub get
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Rename artefact
+        run: |
+          mkdir -p dist
+          cp build/app/outputs/flutter-apk/app-release.apk "dist/prime-store-${GITHUB_REF_NAME:-manual}.apk"
+
+      - name: Attach APK to release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.apk
+          name: Prime ${{ github.ref_name }}
+          body: |
+            Prime storefront APK, built from ${{ github.sha }}.
+
+            Test-signed with a throwaway key, not from the Play Store: Android
+            will ask you to allow installing from this source the first time.
+
+      - name: Upload build artefact
+        uses: actions/upload-artifact@v4
+        with:
+          name: prime-store-apk
+          path: dist/*.apk
+          if-no-files-found: error
