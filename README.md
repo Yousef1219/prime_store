@@ -101,3 +101,23 @@ flutter analyze
   because it needs an OAuth client.
 - Verified: `flutter analyze` clean and `flutter build web --release` builds; the screens above were
   captured from that build.
+
+## Phone sizes
+
+Every screen is checked at three phone widths in both themes:
+
+| Size | Logical pixels | Example device |
+| --- | --- | --- |
+| Small | 360 x 640 | older compact Android phones |
+| Normal | 390 x 844 | iPhone 13/14/15, Pixel 6/7 |
+| Large | 430 x 932 | iPhone 15 Pro Max, Pixel 8 Pro |
+
+`test/responsive_test.dart` renders each screen at those sizes, in light and dark, with the bundled
+fonts loaded, and fails on any `RenderFlex` overflow or layout exception:
+
+```bash
+flutter test test/responsive_test.dart
+```
+
+The screenshots in `docs/screenshots/responsive` are the same screens captured from a release web
+build at those widths.
