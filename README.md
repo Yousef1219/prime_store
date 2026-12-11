@@ -102,6 +102,25 @@ flutter analyze
 - Verified: `flutter analyze` clean and `flutter build web --release` builds; the screens above were
   captured from that build.
 
+## Try it without installing
+
+https://yousef1219.github.io/prime_store/ - the same app running on GitHub Pages. Opens in any
+browser on a phone or a laptop, nothing to install. The page is built from this repo with
+`flutter build web --release --base-href /prime_store/` and published from the `gh-pages` branch.
+
+## Android APK
+
+Releases: https://github.com/Yousef1219/prime_store/releases
+
+The APK is built by the `Release APK` workflow (`.github/workflows/release-apk.yml`) on every `v*`
+tag, and attached to that tag's release. It is signed with a test key, not published through the Play
+Store, so Android shows a warning the first time: allow "install unknown apps" for whichever app
+opened the download, then tap install anyway. Play Protect may also flag it as an unknown app; that
+is expected for a side-loaded APK.
+
+To build it yourself: `flutter build apk --release`, output in
+`build/app/outputs/flutter-apk/app-release.apk`.
+
 ## Phone sizes
 
 Every screen is checked at three phone widths in both themes:
